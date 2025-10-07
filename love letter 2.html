@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Escape Room Puzzle</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:ital@1&display=swap"
+      rel="stylesheet" />
+      <link
+      href="https://fonts.googleapis.com/css2?family=Unbounded:wght@200..900&display=swap"
+      rel="stylesheet" />
+    <link rel="stylesheet" href="love letter 2.css" />
+  </head>
+  <body>
+    <div class="envlope-wrapper">
+      <div id="envelope" class="close">
+        <div class="front flap"></div>
+        <div class="front pocket"></div>
+        <div class="letter">
+          <div class="words riddle">
+            Aku adalah angka,<br>
+            Tapi aku bukan sembarang angka. <br> 
+            Aku ada di jam, <br> 
+            Tapi juga jadi kunci di ruang digital. <br> 
+            Jika jam menunjukkan dua kali angka terkecil, <br> 
+            Kamu akan menemukan aku. <br>
+            Petugas Escape Room akan bertanya "Apa angka itu?"
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="reset">
+      <button id="open">Open</button>
+      <button id="reset">Close</button>
+    </div>
+
+    <div class="password-section">
+      <div class="password-label">Enter The Passcode ! </div>
+      <input type="text" id="passwordInput" class="password-input" placeholder="Enter code">
+      <br>
+      <button id="submitPassword" class="submit-btn">Submit</button>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+    <div class="notification-popup" id="notificationPopup">
+      <div class="notification-title">Data Zero</div>
+      <div class="notification-content">
+IP Address: 192.156.309
+Waktu log-in: 11.00 WIB
+Tempat: Perpustakaan
+      </div>
+      <button class="close-popup" id="closePopup">Close</button>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="love letter 2.js"></script>
+  </body>
+</html>
